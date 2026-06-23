@@ -11,6 +11,14 @@
     background-color: rgb(228, 188, 129);
 }
 
+.about-me h1{
+    font-size:80px;
+    text-align: center;
+    color:#2c2c2c;
+    font-weight: bold;
+}
+
+
 .about{
     padding: 40px;
     display: grid;
@@ -51,14 +59,14 @@
 }
 
 .image{
-    display: flex;
+    display: grid;
     justify-content: center;
     left:950px;
     top:19%;
     align-items: center;
     position: absolute;
     margin-right: 50px;
-    margin-left:-25px;
+    margin-left:-150px;
 
 
 }
