@@ -11,6 +11,50 @@
     background-color: rgb(228, 188, 129);
 }
 
+.navbar{
+    width:1200px;
+    height: 75px;
+    margin:auto
+}
+
+.navbar ul li a{
+    color:#2c2c2c;
+}
+
+.navbar a:hover{
+    color: #1a1a1a;
+}
+
+.menu{
+    width:400px;
+    height:70px;
+    float:center;
+    margin-left: 300px;
+}
+
+.menu ul{
+    display:flex;
+    align-items: right;
+    justify-content: right;
+    float:center;
+}
+
+.menu ul li{
+    align-items: right;
+    justify-content: right;
+    display: flex;
+    float:center;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    margin-top:40px;
+    font-size:20px;
+    font-weight: bold;
+    padding:15px;
+    font-family: Arial;
+}
+
 .about-me h1{
     font-size:80px;
     text-align: center;
